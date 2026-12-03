@@ -1,0 +1,293 @@
+1:"$Sreact.fragment"
+2:I[9813,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-9629ca0daeb7aee1.js"],"default"]
+3:I[3967,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-9629ca0daeb7aee1.js"],"default"]
+9:I[7150,[],""]
+:HL["/_next/static/css/c77393b62a5fcbf5.css","style"]
+0:{"P":null,"b":"AxXt643XYlLO_EG2ha-v4","p":"","c":["","guides","mombo-combo-legacy-achievements"],"i":false,"f":[[["",{"children":["guides",{"children":[["slug","mombo-combo-legacy-achievements","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/c77393b62a5fcbf5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark __variable_359027 __variable_f02060","children":[["$","head",null,{"children":[[["$","script",null,{"async":true,"src":"https://www.googletagmanager.com/gtag/js?id=G-LPBKMGETQN"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-LPBKMGETQN');"}}]],false]}],["$","body",null,{"className":"flex min-h-screen flex-col bg-[var(--dark-1)] text-foreground font-sans antialiased pb-14 md:pb-0","children":[["$","$L2",null,{}],["$","$L3",null,{"groups":[{"label":"Start Here","items":[{"slug":"mombo-combo-legacy-release-date","title":"Mombo Combo Legacy Release Date and Launch Details","label":"Release Date and Launch Details","img":"/images/mombo-combo-legacy/mombo-combo-legacy-release-date.webp","href":"/guides/mombo-combo-legacy-release-date"},{"slug":"mombo-combo-legacy-beginner-guide","title":"Mombo Combo Legacy Beginner Guide: First Hours Made Easy","label":"Beginner Guide: First Hours Made Easy","img":"/images/mombo-combo-legacy/mombo-combo-legacy-beginner-guide.webp","href":"/guides/mombo-combo-legacy-beginner-guide"},{"slug":"mombo-combo-legacy-walkthrough","title":"Mombo Combo Legacy Walkthrough Hub: World Order and Routes","label":"Walkthrough Hub: World Order and Routes","img":"/images/mombo-combo-legacy/mombo-combo-legacy-walkthrough.webp","href":"/guides/mombo-combo-legacy-walkthrough"},{"slug":"mombo-combo-legacy-combo-guide","title":"Mombo Combo Legacy Combo Guide: Hold the Meter at x10","label":"Combo Guide","img":"/images/mombo-combo-legacy/mombo-combo-legacy-combo-guide.webp","href":"/guides/mombo-combo-legacy-combo-guide"}]},{"label":"Platforms","items":[{"slug":"mombo-combo-legacy-switch","title":"Mombo Combo Legacy Nintendo Switch Version Guide","label":"Nintendo Switch Version Guide","img":"/images/mombo-combo-legacy/mombo-combo-legacy-switch.webp","href":"/guides/mombo-combo-legacy-switch"},{"slug":"mombo-combo-legacy-ps5","title":"Mombo Combo Legacy PS5 and PS4 Version Details","label":"PS5 and PS4 Version Details","img":"/images/mombo-combo-legacy/mombo-combo-legacy-ps5.webp","href":"/guides/mombo-combo-legacy-ps5"},{"slug":"mombo-combo-legacy-pc","title":"Mombo Combo Legacy PC Requirements and Steam Guide","label":"PC Requirements and Steam Guide","img":"/images/mombo-combo-legacy/mombo-combo-legacy-pc.webp","href":"/guides/mombo-combo-legacy-pc"}]},{"label":"World Walkthroughs","items":[{"slug":"mombo-combo-legacy-momboland-walkthrough","title":"Mombo Combo Legacy Momboland Walkthrough: Opening Region","label":"Momboland Walkthrough: Opening Region","img":"/images/mombo-combo-legacy/mombo-combo-legacy-momboland-walkthrough.webp","href":"/guides/mombo-combo-legacy-momboland-walkthrough"},{"slug":"mombo-combo-legacy-jurassic-jungle-walkthrough","title":"Mombo Combo Legacy Jurassic Jungle Walkthrough and Dino Form","label":"Jurassic Jungle Walkthrough and Dino Form","img":"/images/mombo-combo-legacy/mombo-combo-legacy-jurassic-jungle-walkthrough.webp","href":"/guides/mombo-combo-legacy-jurassic-jungle-walkthrough"},{"slug":"mombo-combo-legacy-shadow-shogunate-walkthrough","title":"Mombo Combo Legacy Shadow Shogunate Walkthrough","label":"Shadow Shogunate Walkthrough","img":"/images/mombo-combo-legacy/mombo-combo-legacy-shadow-shogunate-walkthrough.webp","href":"/guides/mombo-combo-legacy-shadow-shogunate-walkthrough"},{"slug":"mombo-combo-legacy-whispering-woods-walkthrough","title":"Mombo Combo Legacy Whispering Woods Walkthrough","label":"Whispering Woods Walkthrough","img":"/images/mombo-combo-legacy/mombo-combo-legacy-whispering-woods-walkthrough.webp","href":"/guides/mombo-combo-legacy-whispering-woods-walkthrough"},{"slug":"mombo-combo-legacy-igneous-island-walkthrough","title":"Mombo Combo Legacy Igneous Island Walkthrough","label":"Igneous Island Walkthrough","img":"/images/mombo-combo-legacy/mombo-combo-legacy-igneous-island-walkthrough.webp","href":"/guides/mombo-combo-legacy-igneous-island-walkthrough"},{"slug":"mombo-combo-legacy-glacial-glaze-walkthrough","title":"Mombo Combo Legacy Glacial Glaze Walkthrough","label":"Glacial Glaze Walkthrough","img":"/images/mombo-combo-legacy/mombo-combo-legacy-glacial-glaze-walkthrough.webp","href":"/guides/mombo-combo-legacy-glacial-glaze-walkthrough"}]},{"label":"Forms & Orumons","items":[{"slug":"mombo-combo-legacy-forms","title":"Mombo Combo Legacy All Forms: Unlock Order and Best Uses","label":"All Forms","img":"/images/mombo-combo-legacy/mombo-combo-legacy-forms.webp","href":"/guides/mombo-combo-legacy-forms"},{"slug":"mombo-combo-legacy-orumons","title":"Mombo Combo Legacy Orumons: Eggs, Evolutions and Teams","label":"Orumons: Eggs, Evolutions and Teams","img":"/images/mombo-combo-legacy/mombo-combo-legacy-orumons.webp","href":"/guides/mombo-combo-legacy-orumons"}]},{"label":"Bosses","items":[{"slug":"mombo-combo-legacy-all-bosses","title":"Mombo Combo Legacy All Bosses in Order and Counters","label":"All Bosses in Order and Counters","img":"/images/mombo-combo-legacy/mombo-combo-legacy-all-bosses.webp","href":"/guides/mombo-combo-legacy-all-bosses"},{"slug":"mombo-combo-legacy-mordessauro","title":"Mombo Combo Legacy Mordessauro Boss Guide","label":"Mordessauro Boss Guide","img":"/images/mombo-combo-legacy/mombo-combo-legacy-mordessauro.webp","href":"/guides/mombo-combo-legacy-mordessauro"},{"slug":"mombo-combo-legacy-baltazar","title":"Mombo Combo Legacy Baltazar Boss Guide and Roll Timing","label":"Baltazar Boss Guide and Roll Timing","img":"/images/mombo-combo-legacy/mombo-combo-legacy-baltazar.webp","href":"/guides/mombo-combo-legacy-baltazar"},{"slug":"mombo-combo-legacy-xogum","title":"Mombo Combo Legacy Xogum Boss Guide","label":"Xogum Boss Guide","img":"/images/mombo-combo-legacy/mombo-combo-legacy-xogum.webp","href":"/guides/mombo-combo-legacy-xogum"},{"slug":"mombo-combo-legacy-malvina","title":"Mombo Combo Legacy Malvina Boss Guide","label":"Malvina Boss Guide","img":"/images/mombo-combo-legacy/mombo-combo-legacy-malvina.webp","href":"/guides/mombo-combo-legacy-malvina"},{"slug":"mombo-combo-legacy-final-boss","title":"Mombo Combo Legacy Final Boss Guide: Tomás","label":"Final Boss Guide: Tomás","img":"/images/mombo-combo-legacy/mombo-combo-legacy-final-boss.webp","href":"/guides/mombo-combo-legacy-final-boss"}]},{"label":"Collectibles & Completion","items":[{"slug":"mombo-combo-legacy-hidden-items","title":"Mombo Combo Legacy Hidden Items: All 22 Collectibles","label":"Hidden Items: All 22 Collectibles","img":"/images/mombo-combo-legacy/mombo-combo-legacy-hidden-items.webp","href":"/guides/mombo-combo-legacy-hidden-items"},{"slug":"mombo-combo-legacy-secret-skins","title":"Mombo Combo Legacy Secret Skins and How to Unlock Them","label":"Secret Skins and How to Unlock","img":"/images/mombo-combo-legacy/mombo-combo-legacy-secret-skins.webp","href":"/guides/mombo-combo-legacy-secret-skins"},{"slug":"mombo-combo-legacy-achievements","title":"Mombo Combo Legacy Achievements: All 62 and How to Get Them","label":"Achievements","img":"/images/mombo-combo-legacy/mombo-combo-legacy-achievements.webp","href":"/guides/mombo-combo-legacy-achievements"},{"slug":"mombo-combo-legacy-speedrun","title":"Mombo Combo Legacy Speedrun Guide: Routes and Categories","label":"Speedrun Guide: Routes and Categories","img":"/images/mombo-combo-legacy/mombo-combo-legacy-speedrun.webp","href":"/guides/mombo-combo-legacy-speedrun"}]}]}],"$L4",false,false]}]]}]]}],{"children":["guides","$L5",{"children":[["slug","mombo-combo-legacy-achievements","d"],"$L6",{"children":["__PAGE__","$L7",{},null,false]},null,false]},null,false]},null,false],"$L8",false]],"m":"$undefined","G":["$9",[]],"s":false,"S":true}
+a:I[971,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-9629ca0daeb7aee1.js"],"default"]
+b:I[9766,[],""]
+c:I[8924,[],""]
+d:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","6","static/chunks/app/guides/page-34e58ec7a5a2b85a.js"],""]
+f:I[4431,[],"OutletBoundary"]
+11:I[5278,[],"AsyncMetadataOutlet"]
+13:I[4431,[],"ViewportBoundary"]
+15:I[4431,[],"MetadataBoundary"]
+16:"$Sreact.suspense"
+4:["$","div",null,{"className":"main-content-wrapper","children":[["$","$La",null,{"topics":[],"hasCalculators":false}],["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"mx-auto w-full max-w-2xl flex-1 px-8 py-24 text-center text-white","children":[["$","p",null,{"className":"font-heading text-6xl font-bold text-zinc-700","children":"404"}],["$","h1",null,{"className":"mt-4 font-heading text-2xl font-bold text-foreground","children":"Page Not Found"}],["$","p",null,{"className":"mt-3 leading-relaxed text-zinc-400","children":"The page you are looking for does not exist or has been moved. Try the homepage or one of the topic hubs below."}],["$","div",null,{"className":"mt-8 flex flex-wrap items-center justify-center gap-4","children":[["$","$Ld",null,{"href":"/","className":"rounded-lg border border-zinc-700 px-5 py-2.5 text-sm font-semibold text-zinc-200 hover:border-white hover:text-white transition-colors","children":"Back to Home"}],["$","$Ld",null,{"href":"/about","className":"text-sm font-medium text-zinc-400 hover:text-white transition-colors","children":"About Mombo Combo Legacy Wiki"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","footer",null,{"className":"border-t border-zinc-800/60 py-8","children":["$","div",null,{"className":"mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-6 text-xs text-zinc-500 sm:flex-row","children":[["$","div",null,{"children":"2026 © Mombo Combo Legacy Wiki"}],["$","nav",null,{"aria-label":"Footer","className":"flex items-center gap-4","children":[["$","$Ld",null,{"href":"/about","className":"transition-colors hover:text-zinc-300","children":"About"}],["$","$Ld",null,{"href":"/privacy","className":"transition-colors hover:text-zinc-300","children":"Privacy Policy"}],["$","$Ld",null,{"href":"/tos","className":"transition-colors hover:text-zinc-300","children":"Terms of Service"}]]}]]}]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Mombo Combo Legacy Wiki\",\"url\":\"https://mombocombolegacy.wiki\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://mombocombolegacy.wiki/images/site/mark-256.webp\"},\"email\":\"hello@mombocombolegacy.wiki\"}"}}]]}]
+5:["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+6:["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+7:["$","$1","c",{"children":["$Le",null,["$","$Lf",null,{"children":["$L10",["$","$L11",null,{"promise":"$@12"}]]}]]}]
+8:["$","$1","h",{"children":[null,[["$","$L13",null,{"children":"$L14"}],null],["$","$L15",null,{"children":["$","div",null,{"hidden":true,"children":["$","$16",null,{"fallback":null,"children":"$L17"}]}]}]]}]
+18:I[3284,["619","static/chunks/619-ba102abea3e3d0e4.js","54","static/chunks/app/guides/%5Bslug%5D/page-4328f8d2bdfef125.js"],"default"]
+19:T34d1,
+<p>Mombo Combo Legacy ships with <strong>62 achievements</strong> on Steam and <strong>62 trophies</strong> on PlayStation. The list is unusually well organized: most achievements fall into clear families, and several are guaranteed by normal progression. The hard part is the combo and hidden-item cleanup, not the boss kills. The <a href="/guides/mombo-combo-legacy-hidden-items" class="guide-action-capsule" data-link-type="internal-capsule">hidden items checklist<span class="capsule-arrow">→</span></a> covers the collectible side in detail.</p>
+<p>This page groups every achievement by family, gives the exact requirement and flags the ones that need a deliberate detour.</p>
+<div class="guide-card-wrapper"><a href="/guides/mombo-combo-legacy-hidden-items" class="guide-card-embed" data-link-type="internal-card"><div class="guide-card-media"><img src="/images/mombo-combo-legacy/mombo-combo-legacy-hidden-items.webp" alt="Mombo Combo Legacy Hidden Items: All 22 Collectibles" loading="lazy" class="guide-card-img"><div class="guide-card-scrim"></div><div class="guide-card-pill"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="guide-card-pill-icon"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg><span class="guide-card-pill-read">5 min read</span></div></div><div class="guide-card-body"><div class="guide-card-info"><div class="guide-card-title">Mombo Combo Legacy Hidden Items: All 22 Collectibles</div><p class="guide-card-desc">All 22 hidden items in Mombo Combo Legacy: every plushie, secret skin, Tree Mombo, plaques, soundpad, microphone, statue and the Lost Penguin.</p></div><div class="guide-card-cta"><span class="guide-card-cta-text">Read Full Guide</span><div class="guide-card-cta-circle">↗</div></div></div></a></div>
+<h2 id="boss-achievements">Boss Achievements</h2>
+<p>Seven bosses have named achievements. They unlock on the first kill.</p>
+<div class="callout callout-tip"><div class="callout-title">Combo achievements are per world</div><div class="callout-body"><p>Reach a x10 combo once in each named world; the counter persists only within a level, so build it on a safe opening stretch.</p></div></div>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Achievement</th>
+<th>Boss</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Extinction Event</td>
+<td>Mordessauro</td>
+</tr>
+<tr>
+<td>Rock Solid Victory</td>
+<td>Baltazar</td>
+</tr>
+<tr>
+<td>Bug Slayer</td>
+<td>Xogum</td>
+</tr>
+<tr>
+<td>Venomous Defeat</td>
+<td>Malvina</td>
+</tr>
+<tr>
+<td>Thunderstruck</td>
+<td>Eugenio</td>
+</tr>
+<tr>
+<td>Ashes to Ashes</td>
+<td>Jacinta</td>
+</tr>
+<tr>
+<td>Nine Lives, Zero Chances</td>
+<td>Tomas</td>
+</tr>
+</tbody>
+</table></div>
+<p>The Glacial Gladiator is covered by the Glacial Boss achievement rather than a themed name. If you are following the <a href="/guides/mombo-combo-legacy-all-bosses" class="guide-action-capsule" data-link-type="internal-capsule">boss order<span class="capsule-arrow">→</span></a>, these seven plus the Gladiator are the full set.</p>
+<h2 id="combo-x10-per-world">Combo x10 per World</h2>
+<p>Each of the eight named worlds has an achievement for reaching a x10 combo:</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Achievement</th>
+<th>World</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mombo Mayhem</td>
+<td>Momboland</td>
+</tr>
+<tr>
+<td>Jurassic Fury</td>
+<td>Jurassic Jungle</td>
+</tr>
+<tr>
+<td>Shadow Master</td>
+<td>Shadow Shogunate</td>
+</tr>
+<tr>
+<td>Whispering Warrior</td>
+<td>Whispering Woods</td>
+</tr>
+<tr>
+<td>Toy Breaker</td>
+<td>Terrible Toyland</td>
+</tr>
+<tr>
+<td>Mecha Menace</td>
+<td>Mecha Metropolis</td>
+</tr>
+<tr>
+<td>Volcanic Vortex</td>
+<td>Igneous Island</td>
+</tr>
+<tr>
+<td>Archive Avenger</td>
+<td>Ancient Archives</td>
+</tr>
+</tbody>
+</table></div>
+<p>Glacial Glaze does not have its own named x10 achievement. The <a href="/guides/mombo-combo-legacy-combo-guide" class="guide-action-capsule" data-link-type="internal-capsule">combo guide<span class="capsule-arrow">→</span></a> covers the route logic for holding a chain long enough to hit x10.</p>
+<h2 id="death-achievements">Death Achievements</h2>
+<p>Three achievements reward dying:</p>
+<ul>
+<li><strong>Rookie Mistakes</strong> — die 10 times.</li>
+<li><strong>Reckless Adventurer</strong> — die 50 times.</li>
+<li><strong>Game Over Expert</strong> — die 100 times.</li>
+</ul>
+<p>These are cumulative across the save. You will probably earn the first two without trying, and the third during boss practice. If you are speedrunning, they are the only achievements that conflict with a clean run.</p>
+<p><figure class="figure-block"><img src="/images/mombo-combo-legacy/inline/combo-card-alt.webp" alt="Mombo Combo Legacy combo card showing the score and combo meter"><figcaption>Mombo Combo Legacy combo card showing the score and combo meter</figcaption></figure></p>
+<h2 id="orumon-achievements">Orumon Achievements</h2>
+<p>The Orumon system has seven achievements:</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Achievement</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First Little Hatchling</td>
+<td>Hatch 1 egg</td>
+</tr>
+<tr>
+<td>Orumon Caretaker</td>
+<td>Hatch 10 eggs</td>
+</tr>
+<tr>
+<td>Orumon Family</td>
+<td>Hatch 20 eggs</td>
+</tr>
+<tr>
+<td>Big Steps!</td>
+<td>Evolve an Orumon once</td>
+</tr>
+<tr>
+<td>Final Form!</td>
+<td>Evolve an Orumon to max level</td>
+</tr>
+<tr>
+<td>Orumon Trainer</td>
+<td>Evolve 10 Orumon to max</td>
+</tr>
+<tr>
+<td>Orumon Master</td>
+<td>Evolve 20 Orumon to max</td>
+</tr>
+</tbody>
+</table></div>
+<p>The <a href="/guides/mombo-combo-legacy-orumons" class="guide-action-capsule" data-link-type="internal-capsule">Orumon guide<span class="capsule-arrow">→</span></a> lists the 28 pets by region, including the free pass, Hero Pass and ghost-ship exclusives.</p>
+<h2 id="crystal-achievements">Crystal Achievements</h2>
+<p>Three milestones track lifetime crystals:</p>
+<ul>
+<li><strong>Crystal Collector</strong> — 25,000.</li>
+<li><strong>Crystal Hoarder</strong> — 100,000.</li>
+<li><strong>Crystal Tycoon</strong> — 500,000.</li>
+</ul>
+<p>Crystals come from level pickups and combo bonuses. The 500,000 milestone is a long-tail goal; it will come naturally if you are chasing 100% and replaying for coins.</p>
+<h2 id="hidden-item-achievements">Hidden Item Achievements</h2>
+<p>The plushies and secret objects have their own names:</p>
+<div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>Achievement</th>
+<th>Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prehistoric Hug</td>
+<td>Dino plushie</td>
+</tr>
+<tr>
+<td>Flaming Cuteness</td>
+<td>Fire plushie</td>
+</tr>
+<tr>
+<td>Leafy Comfort</td>
+<td>Leaf plushie</td>
+</tr>
+<tr>
+<td>Silent Snuggles</td>
+<td>Ninja plushie</td>
+</tr>
+<tr>
+<td>Shocking Softness</td>
+<td>Electric plushie</td>
+</tr>
+<tr>
+<td>Stone Softness</td>
+<td>Rock plushie</td>
+</tr>
+<tr>
+<td>Cuddle Buddy</td>
+<td>Base Mombo plushie</td>
+</tr>
+<tr>
+<td>Living Camouflage</td>
+<td>Tree Mombo</td>
+</tr>
+<tr>
+<td>BLAU!</td>
+<td>Dino Statue</td>
+</tr>
+<tr>
+<td>Lost Penguin</td>
+<td>Lost Penguin</td>
+</tr>
+<tr>
+<td>Silver Recognition</td>
+<td>Silver Plaque</td>
+</tr>
+<tr>
+<td>Golden Milestone</td>
+<td>Gold Plaque</td>
+</tr>
+</tbody>
+</table></div>
+<p>The Ice plushie does not have its own achievement, but it counts toward the item list. The same is true for the Editor Soundpad, Kawaii Microphone and Tester Controller.</p>
+<h2 id="skin-achievements">Skin Achievements</h2>
+<p>Five skins have achievements:</p>
+<ul>
+<li><strong>Galactic Style</strong> — Galactic Mombo.</li>
+<li><strong>Burning Darkness</strong> — Dark Fire Mombo.</li>
+<li><strong>Electrifying Look</strong> — Shocking Mombo.</li>
+<li><strong>Diamond Shine</strong> — Diamond Mombo.</li>
+<li><strong>Floral Fashion</strong> — Flower Mombo.</li>
+</ul>
+<p>The Ice Cream skin has no achievement. The <a href="/guides/mombo-combo-legacy-secret-skins" class="guide-action-capsule" data-link-type="internal-capsule">secret skins guide<span class="capsule-arrow">→</span></a> lists all six.</p>
+<h2 id="npc-and-story-achievements">NPC and Story Achievements</h2>
+<p>Talking to the main NPCs unlocks six achievements:</p>
+<ul>
+<li><strong>Wisdom of the Ancients</strong> — the elder cat.</li>
+<li><strong>Furry Caretaker</strong> — the fox.</li>
+<li><strong>Joyful Feathers</strong> — the blue macaw.</li>
+<li><strong>Scholarly Paws</strong> — the bear, Ursula.</li>
+<li><strong>Champion's Gatekeeper</strong> — the brute.</li>
+<li><strong>Feathered Buccaneer</strong> — the pirate bird.</li>
+</ul>
+<p>These require walking up and talking, not just meeting the character in a cutscene. If one is missing, revisit the village and the early regions.</p>
+<h2 id="miscellaneous-achievements">Miscellaneous Achievements</h2>
+<p>The remaining list includes:</p>
+<ul>
+<li><strong>Ruler of the High Seas</strong> — score 5,000 on Oldbeard's Pirate Ship.</li>
+<li><strong>Captain's Feathered Friend</strong> — get the Parrot Orumon.</li>
+<li><strong>Is That... a Baby?!</strong> — find the hidden baby Luna.</li>
+<li><strong>Treasure Hunter</strong> — tied to the hidden-item hunt.</li>
+<li><strong>Was That Really Necessary?</strong> — a joke achievement for an unnecessary action.</li>
+<li><strong>Underground Messenger</strong> — the mole courier.</li>
+<li><strong>Crown of Ice</strong> — the Glacial King.</li>
+<li><strong>Broken Shell</strong> — the Glacial boss turtle.</li>
+</ul>
+<p>Some of these are one-off story beats and cannot be missed if you finish the campaign. Others, like the baby Luna and the pirate ship score, need a deliberate visit.</p>
+<h2 id="completion-order">Completion Order</h2>
+<p>If you want the cleanest route to 62/62:</p>
+<ol>
+<li>Finish the campaign and all eight bosses.</li>
+<li>Clean up the 22 hidden items with the region forms.</li>
+<li>Hatch and evolve 20 Orumon.</li>
+<li>Replay short levels for x10 combos in any world you skipped.</li>
+<li>Bank crystals until 500,000.</li>
+<li>Die 100 times if you are still short; boss practice covers it.</li>
+</ol>
+<h2 id="faq">FAQ</h2>
+<p><strong>How many achievements are in Mombo Combo Legacy?</strong>
+62 on Steam and 62 trophies on PlayStation. The Switch version has no system-level achievements.</p>
+<p><strong>Are there missable achievements?</strong>
+The NPC talks and the hidden items are the easiest to miss. Boss and story achievements are not missable.</p>
+<p><strong>Do achievements carry across platforms?</strong>
+No. Steam, PlayStation and Switch track separately, and Switch has no system list.</p>
+<p><strong>What is the hardest achievement?</strong>
+Crystal Tycoon at 500,000 crystals is the longest. The x10 combo achievements are the most skill-dependent.</p>
+<blockquote>
+<p>Official source: <a href="https://steamcommunity.com/stats/4194840/achievements" class="external-citation-chip" data-link-type="external-citation" target="_blank" rel="noopener noreferrer nofollow">Steam achievements<span class="ext-arrow"> ↗</span></a> · <a href="https://store.steampowered.com/app/4194840/Mombo_Combo_Legacy/" class="external-citation-chip" data-link-type="external-citation" target="_blank" rel="noopener noreferrer nofollow">Steam store page<span class="ext-arrow"> ↗</span></a> · <a href="https://store.playstation.com/en-us/concept/10020162" class="external-citation-chip" data-link-type="external-citation" target="_blank" rel="noopener noreferrer nofollow">PlayStation Store<span class="ext-arrow"> ↗</span></a> · <a href="https://www.nintendo.com/us/store/products/mombo-combo-legacy-switch/" class="external-citation-chip" data-link-type="external-citation" target="_blank" rel="noopener noreferrer nofollow">Nintendo product page<span class="ext-arrow"> ↗</span></a></p>
+</blockquote>
+<div class="guide-next-bento-container"><div class="guide-bento-header"><span class="guide-bento-header-tag">PROGRESSION PATHWAYS</span><h3 class="guide-bento-header-title">Keep reading</h3></div><div class="guide-bento-grid"><a href="/guides/mombo-combo-legacy-hidden-items" class="guide-bento-card" data-link-type="internal-card"><span class="guide-bento-tag">NEXT OBJECTIVE</span><div class="guide-bento-title">Hidden items</div><p class="guide-bento-desc">All 22 hidden items in Mombo Combo Legacy: every plushie, secret skin, Tree Mombo, plaques, soundpad, microphone, statue and the Lost Penguin.</p><div class="guide-bento-cta"><span>Read Progression Route</span><span> →</span></div></a><a href="/guides/mombo-combo-legacy-all-bosses" class="guide-bento-card" data-link-type="internal-card"><span class="guide-bento-tag">NEXT OBJECTIVE</span><div class="guide-bento-title">All bosses</div><p class="guide-bento-desc">Every Mombo Combo Legacy boss in order, with the form that counters each fight, the attack to punish and links to full step-by-step guides.</p><div class="guide-bento-cta"><span>Read Progression Route</span><span> →</span></div></a><a href="/guides/mombo-combo-legacy-speedrun" class="guide-bento-card" data-link-type="internal-card"><span class="guide-bento-tag">NEXT OBJECTIVE</span><div class="guide-bento-title">Speedrun guide</div><p class="guide-bento-desc">A Mombo Combo Legacy speedrun primer: Any%, 100%, Bosses% and Dino Statue% routes, the movement tech that saves time and the practice order that works.</p><div class="guide-bento-cta"><span>Read Progression Route</span><span> →</span></div></a></div></div>e:["$","$L18",null,{"topicId":"mombo-combo-legacy","topicName":"Mombo Combo Legacy","title":"Mombo Combo Legacy Achievements: All 62 and How to Get Them","description":"All 62 Mombo Combo Legacy achievements by category: bosses, combo x10 per world, Orumon eggs, hidden plushies, crystals, deaths and the secret skins.","date":"2026-12-03","imageUrl":"https://mombocombolegacy.wiki/images/mombo-combo-legacy/mombo-combo-legacy-achievements.webp","lastUpdated":"2026-12-03","contentHtml":"$19","toc":[{"id":"boss-achievements","label":"Boss Achievements","level":2},{"id":"combo-x10-per-world","label":"Combo x10 per World","level":2},{"id":"death-achievements","label":"Death Achievements","level":2},{"id":"orumon-achievements","label":"Orumon Achievements","level":2},{"id":"crystal-achievements","label":"Crystal Achievements","level":2},{"id":"hidden-item-achievements","label":"Hidden Item Achievements","level":2},{"id":"skin-achievements","label":"Skin Achievements","level":2},{"id":"npc-and-story-achievements","label":"NPC and Story Achievements","level":2},{"id":"miscellaneous-achievements","label":"Miscellaneous Achievements","level":2},{"id":"completion-order","label":"Completion Order","level":2},{"id":"faq","label":"FAQ","level":2}],"tabs":[{"slug":"guides","label":"Guides","href":"/guides"}],"mainKeyword":"mombo combo legacy achievements","faq":[{"question":"How many achievements are in Mombo Combo Legacy?","answer":"62 on Steam and 62 trophies on PlayStation. The Switch version has no system-level achievements."},{"question":"Are there missable achievements?","answer":"The NPC talks and the hidden items are the easiest to miss. Boss and story achievements are not missable."},{"question":"Do achievements carry across platforms?","answer":"No. Steam, PlayStation and Switch track separately, and Switch has no system list."},{"question":"What is the hardest achievement?","answer":"Crystal Tycoon at 500,000 crystals is the longest. The x10 combo achievements are the most skill-dependent. > Official source: [Steam achievements](https://steamcommunity.com/stats/4194840/achievements) · [Steam store page](https://store.steampowered.com/app/4194840/Mombo_Combo_Legacy/) · [PlayStation Store](https://store.playstation.com/en-us/concept/10020162) · [Nintendo product page](https://www.nintendo.com/us/store/products/mombo-combo-legacy-switch/) > [!next] Keep reading > - **[Hidden items](/guides/mombo-combo-legacy-hidden-items)** > - **[All bosses](/guides/mombo-combo-legacy-all-bosses)** > - **[Speedrun guide](/guides/mombo-combo-legacy-speedrun)**"}],"canonicalUrl":"https://mombocombolegacy.wiki/guides/mombo-combo-legacy-achievements","video":null,"codes":[]}]
+14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+10:null
+1a:I[622,[],"IconMark"]
+12:{"metadata":[["$","title","0",{"children":"Mombo Combo Legacy Achievements: All 62 and How to Get Them"}],["$","meta","1",{"name":"description","content":"All 62 Mombo Combo Legacy achievements by category: bosses, combo x10 per world, Orumon eggs, hidden plushies, crystals, deaths and the secret skins."}],["$","link","2",{"rel":"canonical","href":"https://mombocombolegacy.wiki/guides/mombo-combo-legacy-achievements"}],["$","meta","3",{"name":"google-site-verification","content":"VewIsq8bByYxX8VdpFzBJ5pqmS6hHLgrXfq6q5dmdAs"}],["$","meta","4",{"property":"og:title","content":"Mombo Combo Legacy Achievements: All 62 and How to Get Them"}],["$","meta","5",{"property":"og:description","content":"All 62 Mombo Combo Legacy achievements by category: bosses, combo x10 per world, Orumon eggs, hidden plushies, crystals, deaths and the secret skins."}],["$","meta","6",{"property":"og:url","content":"https://mombocombolegacy.wiki/guides/mombo-combo-legacy-achievements"}],["$","meta","7",{"property":"og:image","content":"https://mombocombolegacy.wiki/images/mombo-combo-legacy/mombo-combo-legacy-achievements.webp"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"property":"article:published_time","content":"2026-12-03"}],["$","meta","10",{"property":"article:modified_time","content":"2026-12-03T00:00:00.000Z"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Mombo Combo Legacy Achievements: All 62 and How to Get Them"}],["$","meta","13",{"name":"twitter:description","content":"All 62 Mombo Combo Legacy achievements by category: bosses, combo x10 per world, Orumon eggs, hidden plushies, crystals, deaths and the secret skins."}],["$","meta","14",{"name":"twitter:image","content":"https://mombocombolegacy.wiki/images/mombo-combo-legacy/mombo-combo-legacy-achievements.webp"}],["$","link","15",{"rel":"shortcut icon","href":"/favicon-32x32.png"}],["$","link","16",{"rel":"icon","href":"/favicon-32x32.png","sizes":"32x32","type":"image/png"}],["$","link","17",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","$L1a","18",{}]],"error":null,"digest":"$undefined"}
+17:"$12:metadata"
